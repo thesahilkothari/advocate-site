@@ -1,3 +1,4 @@
+import BrandLogo from "../../components/BrandLogo";
 // app/insights/page.jsx
 import { POSTS } from "../../lib/insights";
 import { createPageMetadata } from "../../lib/site";
@@ -12,6 +13,7 @@ export default function Page() {
   const sorted = [...POSTS].sort((a, b) => b.date.localeCompare(a.date));
   return (
     <main id="main-content" className="mx-auto max-w-4xl px-4 py-12 text-white">
+      <a href="/" className="mb-5 inline-block"><BrandLogo className="w-36 rounded bg-[#f7f2e8] p-1" /></a>
       <h1 className="text-4xl font-semibold">Legal insights and practical checklists</h1>
       <p className="mt-3 text-white/80 text-sm">
         Informational notes only. Not legal advice or solicitation. For case-specific guidance, please{" "}

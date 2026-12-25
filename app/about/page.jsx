@@ -1,3 +1,4 @@
+import BrandLogo from "../../components/BrandLogo";
 import { ADVOCATE, PRIMARY_NAV, SITE_URL, createPageMetadata } from "../../lib/site";
 
 export const metadata = createPageMetadata({
@@ -65,7 +66,7 @@ export default function AboutPage() {
     <div className="min-h-screen bg-[#0B0F14] text-white">
       <header className="border-b border-white/10 bg-[#0B0F14]/95">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-6 px-4 py-5">
-          <a href="/" className="font-semibold">
+          <a href="/" className="font-semibold"><BrandLogo className="mb-1 w-28 rounded bg-[#f7f2e8] p-1" />
             {ADVOCATE.name}
             <span className="block text-xs font-normal text-white/55">Enrl. {ADVOCATE.enrollment}</span>
           </a>

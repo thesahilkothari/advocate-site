@@ -1,3 +1,5 @@
+import BrandLogo from "../../components/BrandLogo";
+import { FIRM } from "../../lib/branding";
 import MediationEnquiryForm from "../_components/MediationEnquiryForm";
 import { ADVOCATE, PRIMARY_NAV, SITE_URL } from "../../lib/site";
 import { createPageMetadata } from "../../lib/site";
@@ -72,7 +74,7 @@ export default function MediationPage() {
     <div className="site-shell min-h-screen overflow-hidden bg-[#071218] text-[#f7f2e8]">
       <header className="relative z-20 border-b border-white/[.08] bg-[#071218]/80 backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-4 py-3 sm:px-6 lg:px-8">
-          <a href="/" className="flex items-center gap-3"><Image src={ADVOCATE.logo} alt="Kothari Vakil" width={40} height={40} className="h-10 w-10 rounded-xl border border-[#d9b96e]/25 bg-[#f7f2e8] p-1" /><span className="font-serif text-sm font-semibold sm:text-base"><span className="sm:hidden">Kothari Vakil</span><span className="hidden sm:inline">{ADVOCATE.name}</span><small className="mt-0.5 hidden font-sans text-[9px] font-normal uppercase tracking-[.15em] text-white/45 sm:block">Advocate · Accredited Mediator</small></span></a>
+          <a href="/" className="flex items-center gap-3"><BrandLogo variant="icon" decorative className="w-10 shrink-0 rounded-xl" /><span className="font-serif text-sm font-semibold sm:text-base">{FIRM.name}<small className="mt-0.5 hidden font-sans text-[9px] font-normal uppercase tracking-[.15em] text-white/45 sm:block">Advocate · Accredited Mediator</small></span></a>
           <nav aria-label="Primary navigation" className="hidden gap-1 text-xs text-white/60 lg:flex">
             {PRIMARY_NAV.map((item) => <a key={item.href} href={item.href} className={`rounded-full px-3 py-2 transition hover:bg-white/[.05] hover:text-white ${item.href === "/mediation" ? "bg-[#d9b96e]/10 text-[#e8ca83]" : ""}`}>{item.label}</a>)}
           </nav>

@@ -1,5 +1,7 @@
 // app/internship-certificate/page.jsx
 import crypto from "crypto";
+import BrandLogo from "../../components/BrandLogo";
+import PrintButton from "./PrintButton";
 
 export const dynamic = "force-dynamic";
 export const metadata = {
@@ -86,6 +88,7 @@ export default function Page({ searchParams }) {
         {/* Certificate */}
         <div className="mt-6 bg-white text-black rounded-2xl p-8 md:p-12 shadow-2xl border border-black/10 print:shadow-none">
           <div className="text-center">
+            <BrandLogo className="mx-auto w-48" />
             <div className="text-xs tracking-wider text-black/70">Office of Adv. Sahil S. Kothari</div>
             <h2 className="text-2xl md:text-3xl font-semibold mt-1">Certificate of Internship</h2>
             <div className="text-sm text-black/60 mt-1">Certificate ID: {d.id}</div>
@@ -130,14 +133,3 @@ export default function Page({ searchParams }) {
   );
 }
 
-// tiny client button just for print
-function PrintButton() {
-  return (
-    <button
-      onClick={() => typeof window !== "undefined" && window.print()}
-      className="px-4 py-2 rounded-md border border-white/10 bg-white/10 hover:bg-white/20 print:hidden"
-    >
-      Print / Save as PDF
-    </button>
-  );
-}
