@@ -1,3 +1,4 @@
+import BrandLogo from "../../components/BrandLogo";
 import { FORM_ACTION, SITE_URL, createPageMetadata } from "../../lib/site";
 
 export const metadata = createPageMetadata({
@@ -11,6 +12,7 @@ export default function Page() {
   return (
     <main id="main-content" className="min-h-screen bg-[#0B0F14] text-white">
       <div className="mx-auto max-w-6xl px-4 py-10">
+        <a href="/" className="mb-6 inline-block"><BrandLogo className="w-40 rounded-lg bg-[#f7f2e8] p-1" /></a>
         <h1 className="text-3xl font-semibold">Internships</h1>
         <p className="mt-3 text-white/80 text-sm leading-relaxed">
           Opportunities for <strong>law undergraduates</strong> and <strong>law graduates</strong> in three modes:
