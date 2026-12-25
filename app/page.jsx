@@ -1,6 +1,8 @@
 'use client';
 import React, { useState, useEffect } from "react";
 import Image from "next/image";
+import BrandLogo from "../components/BrandLogo";
+import { FIRM } from "../lib/branding";
 import { ArrowUpRight, BadgeCheck, BriefcaseBusiness, Clock3, Gavel, Scale, Phone, Mail, MapPin, ChevronRight, Shield, Users, MessageSquare, FileText, Building2, Landmark, CheckCircle, Handshake, Globe2, Languages, MoveRight } from "lucide-react";
 import { ADVOCATE, FORM_ACTION, PRIMARY_NAV, SITE_URL } from "../lib/site";
 import { POSTS } from "../lib/insights";
@@ -144,9 +146,9 @@ function Header({ sticky }) {
     <header className={`top-0 z-40 w-full border-b transition-all duration-300 ${sticky ? "sticky border-white/10 bg-[#071218]/90 shadow-[0_20px_50px_rgba(0,0,0,.22)] backdrop-blur-xl" : "border-transparent bg-[#071218]/40"}`}>
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
         <a href="/" className="group flex min-w-0 items-center gap-3">
-          <Image src={ADVOCATE.logo} alt="Kothari Vakil logo" width={42} height={42} className="h-10 w-10 rounded-xl border border-[#d9b96e]/30 bg-[#f7f2e8] p-1 shadow-lg transition group-hover:border-[#d9b96e]/60" />
+          <BrandLogo variant="icon" decorative className="w-10 shrink-0 rounded-xl border border-[#d9b96e]/30" />
           <div>
-            <div className="truncate font-serif text-[15px] font-semibold leading-tight tracking-wide text-[#fffaf0] sm:text-base"><span className="sm:hidden">Kothari Vakil</span><span className="hidden sm:inline">{ADVOCATE.name}</span></div>
+            <div className="truncate font-serif text-[15px] font-semibold leading-tight tracking-wide text-[#fffaf0] sm:text-base">{FIRM.name}</div>
             <div className="mt-0.5 hidden text-[10px] uppercase tracking-[.16em] text-[#c9bfae] sm:block">Advocate · Accredited Mediator</div>
           </div>
         </a>
@@ -630,7 +632,7 @@ function Footer() {
       <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 px-4 py-9 text-sm text-white/45 sm:px-6 md:flex-row md:items-center lg:px-8">
         <div>
           <div className="flex items-center gap-3 text-[#fff8eb]">
-            <Image src={ADVOCATE.logo} alt="" width={32} height={32} className="h-8 w-8 rounded-lg border border-[#d9b96e]/20 bg-[#f7f2e8] p-1" />
+            <BrandLogo className="w-36 rounded-lg bg-[#f7f2e8] p-1" />
             <span className="font-serif">{ADVOCATE.name}</span>
           </div>
           <div className="mt-2 max-w-xl text-xs leading-5">Enrl. {ADVOCATE.enrollment} · {ADVOCATE.practice}</div>
@@ -666,6 +668,7 @@ function Disclaimer({ onAccept }) {
       <Card className="w-full max-w-xl rounded-[2rem] border-[#d9b96e]/15 bg-[#0c1a20] shadow-[0_30px_100px_rgba(0,0,0,.55)]">
         <CardContent className="p-7 text-sm sm:p-9">
           <div className="flex items-center gap-3 text-[#d9b96e]"><Scale className="h-5 w-5" /><span className="text-[10px] font-semibold uppercase tracking-[.18em]">Professional notice</span></div>
+          <BrandLogo className="mt-4 w-40 rounded-lg bg-[#f7f2e8] p-1" />
           <h2 id="disclaimer-title" className="mt-5 font-serif text-3xl text-[#fff8eb]">Voluntary access to legal information.</h2>
           <p className="mt-4 leading-7 text-white/65">By clicking “I Agree”, you acknowledge that you wish to access this website to obtain information at your own volition and there has been no solicitation, advertisement, or inducement by the advocate or the chambers.</p>
           <ul className="mt-4 space-y-2 text-xs leading-6 text-white/50">
