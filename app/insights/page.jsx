@@ -20,6 +20,7 @@ export default function Page() {
         <a className="underline hover:text-white" href="/#contact">contact</a>.
       </p>
 
+      <a href="/insights/feed.xml" className="mt-4 inline-block text-sm underline">Subscribe via RSS</a>
       <div className="mt-8 grid gap-4">
         {sorted.map((p) => (
           <article key={p.slug} className="rounded-2xl border border-white/10 p-5 bg-white/5">
