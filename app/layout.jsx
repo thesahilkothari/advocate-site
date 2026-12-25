@@ -1,5 +1,6 @@
 // app/layout.jsx
 import "./globals.css";
+import { FIRM } from "../lib/branding";
 import { ADVOCATE, SITE_URL, SOCIAL_PREVIEW } from "../lib/site";
 
 export const metadata = {
@@ -7,7 +8,7 @@ export const metadata = {
   title: "Adv. Sahil S. Kothari | Advocate & Accredited Mediator",
   description:
     "Litigation, drafting, advisory and accredited mediation information from Adv. Sahil S. Kothari in Baramati, Maharashtra.",
-  applicationName: "Kothari Vakil",
+  applicationName: FIRM.name,
   alternates: { canonical: SITE_URL },
   robots: {
     index: true,
@@ -24,7 +25,7 @@ export const metadata = {
     type: "website",
     locale: "en_IN",
     url: SITE_URL,
-    siteName: "Kothari Vakil",
+    siteName: FIRM.name,
     title: "Adv. Sahil S. Kothari | Advocate & Accredited Mediator",
     description:
       "Litigation, drafting, advisory and accredited mediation information from Baramati for individuals and businesses in Maharashtra.",
@@ -45,17 +46,7 @@ export const metadata = {
       "Litigation, drafting, advisory and accredited mediation information from Baramati for individuals and businesses in Maharashtra.",
     images: [{ url: SOCIAL_PREVIEW.url, alt: SOCIAL_PREVIEW.alt }],
   },
-  icons: {
-    icon: [
-      { url: "/kothari-vakil-icon.svg", type: "image/svg+xml" },
-      { url: "/kothari-vakil-icon-32.png", type: "image/png", sizes: "32x32" },
-      { url: "/favicon.ico", sizes: "any" },
-    ],
-    shortcut: "/favicon.ico",
-    apple: [
-      { url: "/apple-touch-icon.png", type: "image/png", sizes: "180x180" },
-    ],
-  },
+  icons: { icon: [{ url: FIRM.icon, type: "image/svg+xml" }] },
 };
 
 export const viewport = {
@@ -124,7 +115,8 @@ const structuredData = {
     {
       "@type": "LegalService",
       "@id": `${SITE_URL}/#practice`,
-      name: ADVOCATE.name,
+      name: FIRM.name,
+      logo: `${SITE_URL}${FIRM.logo}`,
       alternateName: ADVOCATE.alternateNames,
       url: SITE_URL,
       image: SOCIAL_PREVIEW.url,
@@ -169,7 +161,7 @@ const structuredData = {
     {
       "@type": "WebSite",
       "@id": `${SITE_URL}/#website`,
-      name: "Kothari Vakil",
+      name: FIRM.name,
       url: SITE_URL,
       publisher: { "@id": `${SITE_URL}/#advocate` },
       inLanguage: "en-IN",
